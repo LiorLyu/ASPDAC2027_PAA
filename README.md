@@ -1,2 +1,7 @@
-# ASPDAC2027_PAA
-This is my work accpeted by ASPDAC2027 named Sample-Efficient Neural Compact Modeling for Design-Technology Co-Optimization.
+# Sample-Efficient Neural Compact Modeling for Design-Technology Co-Optimization
+
+Accepted at ASP-DAC 2027.
+
+This repository hosts the author-accepted manuscript.
+
+[Read the paper (PDF)](./ASPDAC2027_PAA.pdf)
